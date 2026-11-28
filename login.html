@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Acesso administrativo NG Studio.">
+
+    <meta name="theme-color" content="#120702">
+
+    <title>Login Administrador | NG Studio</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- ÍCONES -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body class="login-body">
+
+    <main class="login-container">
+
+        <section class="login-card">
+
+            <header class="login-header">
+
+                <div class="logo-text"
+                     style="font-size:2rem;margin-bottom:10px;">
+                    NG <span>STUDIO</span>
+                </div>
+
+                <h2>Acesso Restrito</h2>
+
+                <p>Painel de Administração</p>
+
+            </header>
+
+            <!-- FORMULÁRIO DE LOGIN -->
+            <form id="login-form">
+
+                <div class="input-group">
+
+                    <label for="email">
+                        <i class="fas fa-envelope"></i>
+                        E-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="O seu e-mail"
+                        autocomplete="username"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="password">
+                        <i class="fas fa-lock"></i>
+                        Palavra-passe
+                    </label>
+
+                    <div class="password-input-wrapper">
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="A sua palavra-passe"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <i
+                            class="fas fa-eye-slash"
+                            id="toggle-password"
+                            title="Mostrar/Ocultar"
+                        ></i>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn-login">
+                    Entrar no Painel
+                </button>
+
+            </form>
+
+            <footer class="login-footer">
+
+                <a href="index.html">
+                    <i class="fas fa-arrow-left"></i>
+                    Voltar ao site público
+                </a>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL -->
+    <div
+        id="custom-modal"
+        class="modal-overlay"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        aria-describedby="modal-message"
+    >
+
+        <div class="modal-card">
+
+            <div class="modal-icon" id="modal-icon">
+                <i class="fas fa-times"></i>
+            </div>
+
+            <h3 id="modal-title">Erro</h3>
+
+            <p id="modal-message">
+                Mensagem de erro.
+            </p>
+
+            <button
+                id="modal-close"
+                class="btn-login"
+                type="button"
+                style="margin-top:20px;">
+                Entendido
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- SUPABASE V2 -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- CONFIGURAÇÃO DO SUPABASE -->
+    <script src="js/supabase.js"></script>
+
+    <!-- AUTENTICAÇÃO -->
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
